@@ -1,0 +1,26 @@
+<!-- app/src/main/res/values/strings.xml -->
+<!-- Role: Centralizes user-facing copy for the Mars weather app. -->
+<!-- Reason: Keeps UI text consistent and easy to localize or tweak. -->
+<!-- Relevant Files: app/src/main/java/com/example/webapisample/MainActivity.kt, app/src/main/res/layout/activity_main.xml -->
+<resources>
+    <string name="app_name">MarsWeather</string>
+    <string name="button_refresh">火星の天気を更新</string>
+    <string name="title_mars_weather">Mars Weather</string>
+    <string name="subtitle_mars_weather">NASA InSight の最新公開データ</string>
+    <string name="value_placeholder">--</string>
+    <string name="status_idle">ボタンを押して最新データを取得してください</string>
+    <string name="status_loading">更新中…</string>
+    <string name="status_success">Sol %1$s のデータを取得しました</string>
+    <string name="status_error_generic">データ取得に失敗しました</string>
+    <string name="status_error_no_sol">最新のSolデータが見つかりません</string>
+    <string name="value_no_data">データなし</string>
+    <string name="format_celsius">%.1f ℃</string>
+    <string name="format_pressure">%.1f Pa</string>
+    <string name="format_wind">%.1f m/s</string>
+    <string name="label_sol_format">Sol %1$s</string>
+    <string name="label_season_format">Season: %1$s</string>
+    <string name="label_temp_format">気温 平均 %1$s / 最低 %2$s / 最高 %3$s</string>
+    <string name="label_pressure_format">気圧 平均 %1$s</string>
+    <string name="label_wind_format">風速 平均 %1$s</string>
+    <string name="label_timestamp_format">初回観測: %1$s</string>
+</resources>

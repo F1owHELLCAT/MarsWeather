@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- app/src/main/res/values/colors.xml -->
+<!-- Role: Central color palette for the Mars weather UI. -->
+<!-- Reason: Keeps shared tint values consistent across components. -->
+<!-- Relevant Files: app/src/main/res/layout/activity_main.xml, app/src/main/java/com/example/webapisample/MainActivity.kt -->
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="mars_accent">#C1440E</color>
+</resources>
